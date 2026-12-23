@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @bigdog765
 - 👀 I’m interested in ...physics engines, computer graphics, game development, backend programming.
-- 🌱 I’m currently learning ... graduated from wayne state cs in 2023
+- 🌱 I’m currently learning ... data pipelines, agentic development. 
 - 💞️ I’m looking to collaborate on ... anything!
 - 📫 How to reach me ... aidy.vg@gmail.com
 
